@@ -258,6 +258,7 @@ export const featuredProjects: Project[] = [
     title: "OptiLearn",
     subtitle: "AI-Powered Learning App with Learning Analytics",
     context: "IE33002 Final Year Project",
+    award: "Mobile Application Excellence Award",
     role: "Solo developer",
     description:
       "A mobile learning app that turns lecture notes into study material with AI, and uses analytics to help students understand and predict their performance.",
@@ -348,6 +349,14 @@ export const featuredProjects: Project[] = [
           title: "Architecture",
           wideFirst: true,
           items: [{ src: "/projects/optilearn/architecture.jpg", caption: "Flutter app · Firebase · Google Gemini AI engine" }],
+        },
+        {
+          title: "Recognition",
+          wideFirst: true,
+          items: [
+            { src: "/projects/optilearn/award-stage.png", caption: "Receiving the Mobile Application Excellence Award — FCI Innovation Showcase 2026, Dewan Theatrette UMSKAL, 16 Dec 2026" },
+            { src: "/projects/optilearn/award-certificate.png", caption: "Certificate of Achievement — Faculty of Computing & Informatics, UMS" },
+          ],
         },
       ],
       next: [
@@ -530,6 +539,7 @@ export const certifications: Certification[] = [
 ];
 
 export const awards = [
+  { year: "2026", title: "Mobile Application Excellence Award", detail: "OptiLearn — FCI Innovation Showcase 2026, UMSKAL" },
   { year: "2026", title: "Gold Medal & Best Community Transformation Award", detail: "Chanang Hill — Impact Digital Community Tourism (IDCT) 2.0" },
   { year: "2026", title: "Best Project Award (1st Place)", detail: "FloatIQ — Smart Tech Innovation Exhibition (INNOVATIOT)" },
   { year: "2025", title: "Finalist", detail: "MarineHack 2025" },
